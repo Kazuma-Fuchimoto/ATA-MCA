@@ -1,0 +1,17 @@
+time LB/UB,55,60
+theta,UpperBounds,LowerBounds
+-2,8,4
+-1.5,10,6
+-1,11,7
+-0.5,11,7
+0,11,7
+0.5,11,7
+1,11,7
+1.5,10,6
+2,8,4
+fieldID,#items,Overlaps
+A,5,2
+B,5,2
+C,5,2
+D,5,2
+E,5,2
